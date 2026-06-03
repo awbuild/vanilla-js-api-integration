@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stock Tracker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+
+    <!-- header: title + portfolio total -->
+    <header>
+      <h1>Stock Tracker</h1>
+      <p id="total-portfolio-value">Portfolio Value: $0.00</p>
+    </header>
+
+    <!-- error message shown to user -->
+    <div id="error-message" style="display: none; color: red; margin-bottom: 16px;"></div>
+
+    <!-- main: two column layout -->
+    <main>
+
+      <!-- left: search + watchlist -->
+      <div id="left-column">
+
+        <div id="search-section">
+          <input type="text" id="search-input" placeholder="Enter stock symbol..." />
+          <button id="search-button">Search</button>
+        </div>
+
+        <div id="watchlist-section">
+          <h2>Watchlist</h2>
+          <!-- watchlist items added by JS -->
+          <div id="watchlist-items"></div>
+        </div>
+
+      </div>
+
+      <!-- right: stock details filled by JS after search -->
+      <div id="right-column">
+
+        <div id="stock-details-section">
+          <h2>Stock Details</h2>
+          <div id="stock-details-content">
+            <p>Search for a stock to see details here.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
