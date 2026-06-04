@@ -21,4 +21,4 @@ A vanilla JavaScript app that lets you search for stocks, track your portfolio, 
 
 ## Setup
 
-Open `index.html` in your browser
+Open index.html in your browser.
