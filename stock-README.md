@@ -1,33 +1,24 @@
-# Stock Tracker App
+# Stock Tracker
 
-A browser-based stock tracker that searches real-time stock data, tracks portfolio value, and saves a watchlist using the Alpha Vantage API.
-
----
+A vanilla JavaScript app that lets you search for stocks, track your portfolio, and save a watchlist.
 
 ## Tech Stack
 
 - HTML
 - CSS
 - JavaScript
-
----
-
-## API
-
-- Alpha Vantage — free API key
-
----
+- Alpha Vantage API
+- localStorage
 
 ## Features
 
 - Search stocks by symbol
-- View current price, daily change, and percentage change
-- Track number of shares owned and total portfolio value
+- View current price and daily change
+- Track shares owned and total position value
 - Save stocks to a watchlist
-- Data persists across sessions with localStorage
+- Portfolio total updates automatically
+- Data persists on page refresh
 
----
+## Setup
 
-## How to Run
-
-Open `index.html` in your browser.
+Open `index.html` in your browser
